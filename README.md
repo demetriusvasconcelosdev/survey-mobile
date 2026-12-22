@@ -21,3 +21,15 @@ The UI depends on a survey interface. Practice data and REST implement the same 
 ## Native runners
 
 Run `sh tool/platforms.sh` once from a clean checkout to generate local Android and iOS projects with your installed Flutter SDK. Then run `flutter run` on a configured device. The script refuses to overwrite existing runners. Android builds require the Android SDK. iOS builds require Xcode on macOS. Customize bundle IDs, icons and signing before distribution.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Abra **Try the demo**, escolha a primeira enquete e toque em Wednesday. A tela destaca o voto e mostra a distribuição das respostas. A sessão de demonstração usa dados locais e descarta os votos ao sair.
+
+_Capturas da versão Flutter Web em uma janela de 390 × 844 pixels._
+
+| Modo de demonstração | Enquetes da equipe | Escolha do dia | Resultado com o voto em destaque |
+| --- | --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Modo de demonstração"> | <img src="docs/fluxo/2.png" width="310" alt="Enquetes da equipe"> | <img src="docs/fluxo/3.png" width="310" alt="Escolha do dia"> | <img src="docs/fluxo/4.png" width="310" alt="Resultado com o voto em destaque"> |
+<!-- /fluxo -->
